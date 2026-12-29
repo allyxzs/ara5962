@@ -1,0 +1,33 @@
+{
+ "n": 5962,
+ "name": "Fish Farming & Ponds Chronicler",
+ "function": "Pond water quality diary",
+ "palette": "#ff79c6",
+ "layout": "dial",
+ "port": 59620,
+ "defaults": [
+  48.0,
+  12.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  36.0,
+  4.5,
+  36.0,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (pond tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 70 q22-26 52-26 q30 0 42 26 q-12 24-42 24 q-30 0-52-24 Z\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"84\" cy=\"64\" r=\"4\" fill=\"#ff79c6\"/><path d=\"M14 70 L34 52 M14 70 L34 88 M18 104 q14-8 28 0 q14 8 28 0 q14-8 28 0\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
